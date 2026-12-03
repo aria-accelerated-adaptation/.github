@@ -2,15 +2,15 @@
 
 Welcome to the ARIA Accelerated Adaptation Programme Data & Analytics hub.
 
-## Quick Navigation
-* **Training & reproducibility guide:** [FAIR² for Research Software (University of Sheffield RSE)](https://fair2-for-research-software.github.io/) — *Practical guides on FAIR and open science.*
+## Quick navigation
 * **Consortium data standards:** All projects are encouraged to provide details on samples and their meta-data as well as scripts, pipelines and packages in their respective repositories below. These will then be uploaded to relevant and citable repositories via [COPO](https://copo-project.org/) for archiving.
+* * **Training & reproducibility guide:** [FAIR² for Research Software (University of Sheffield RSE)](https://fair2-for-research-software.github.io/) — *Practical guides on FAIR and open science.*
 * **Need TA4 Support?** Open an Issue inside your project's repository.
 
-## TA1 Project Repositories
+## TA1 project repositories
 *(Note: Active project repositories remain **Private** to project teams and TA4 until publication.)*
 
-| Project | Lead Lab / Institution | Repository |
+| Project | Institution | Repository |
 | :--- | :--- | :--- |
 | **SHIELD: Skin holobiont immunity via engineered lineages and design for amphibian chytrid resistance** | Cultivarium | [`aria-accelerated-adaptation/amphibian-chytrid-reistance`](https://github.com/aria-accelerated-adaptation/amphibian-chytrid-reistance) |
 | **Externally-delivered multiplex RNAi silencing ash-dieback virulence genes** | Cardiff University | [`aria-accelerated-adaptation/RNAi-vaccine-ash`](https://github.com/aria-accelerated-adaptation/RNAi-vaccine-ash) |
