@@ -2,9 +2,18 @@
 
 Welcome to the ARIA Accelerated Adaptation Programme Data & Analytics hub.
 
+## News and updates
+
+Please keep the following (UK) times free for at least one member from your team to attend each FAIR research software training session:
+
+Software availability: Tuesday 2nd March 2027 13.00 - 16.30
+Coding best practice: Thursday 4th March 2027 13.00 - 16.30
+Tools for reproducibility: Tuesday 9th March 2027 13.00 - 16.30
+Software dissemination: Thursday 11th March 2027 13.00 - 16.30
+
 ## Quick navigation
 * **Consortium data standards:** All projects are encouraged to provide details on samples and their meta-data as well as scripts, pipelines and packages in their respective repositories below. These will then be uploaded to relevant and citable repositories via [COPO](https://copo-project.org/) for archiving.
-* * **Training & reproducibility guide:** [FAIR² for Research Software (University of Sheffield RSE)](https://fair2-for-research-software.github.io/) — *Practical guides on FAIR and open science.*
+* **Training & reproducibility guide:** [FAIR² for Research Software (University of Sheffield RSE)](https://fair2-for-research-software.github.io/) — *Practical guides on FAIR and open science.*
 * **Need TA4 Support?** Open an Issue inside your project's repository.
 
 ## TA1 project repositories
