@@ -5,7 +5,7 @@ Welcome to the ARIA Accelerated Adaptation Programme Data & Analytics hub.
 ## News and updates
 
 ### FAIR Research Software Training Sessions (March 2027)
-> Please hold the following **UK (GMT)** dates and times in your calendars. At least **one member from each TA1 team** should attend each session.
+> Please hold the following **UK (GMT)** dates and times in your calendars. At least **one member from each TA1 team** should attend each session. Please note exact session themes are in progress and the below is a draft plan, however, timings are fixed.
 
 | Session Topic | Date | Time (UK) |
 | :--- | :--- | :--- |
